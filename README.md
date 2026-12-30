@@ -4,7 +4,7 @@
 
 Hey, I'm Burhan, and this is Sentinel, my first ever drone. I wanted to build a drone that finds a fire and puts it out with water, and I built it in my room with limited parts and money.
 
-The unusual bit: instead of a Raspberry Pi, it uses an old Android phone as the brain and an ESP32 to control the hardware, talking over USB.
+The unusual  bit: instead of a Raspberry Pi, it uses an old Android phone as the brain and an ESP32 to control the hardware, talking over USB.
 
 **Current status:** it's a prototype and it does **not fly properly yet**. The fire detection and water spray parts are what I demonstrated. Please don't use it on real fires.
 
