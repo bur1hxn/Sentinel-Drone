@@ -2,7 +2,7 @@
 
 ![Sentinel](photos/01_final_drone.jpg)
 
-Hey, I'm Burhanuddin, and this is Sentinel, my first ever drone. I wanted to build a drone that finds a fire and puts it out with water, and I built it in my room with limited parts and money.
+Hey, I'm Burhan, and this is Sentinel, my first ever drone. I wanted to build a drone that finds a fire and puts it out with water, and I built it in my room with limited parts and money.
 
 The unusual bit: instead of a Raspberry Pi, it uses an old Android phone as the brain and an ESP32 to control the hardware, talking over USB.
 
